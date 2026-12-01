@@ -1,0 +1,3 @@
+Low Poly Subway Free by heyheythere - https://heyheythere.itch.io/low-poly-subway-free - CC BY 4.0
+
+ATTUNE modifications: pastel atlas remapping, softened baked vertex occlusion, new station lettering, shortened cutaway canopy, layout/instancing, and dynamic display overlay. Original source files are preserved in source-assets/subway. Train, passengers, simulation and UI are ATTUNE project code, not part of this asset pack.
